@@ -184,6 +184,10 @@ Keep these tracks optional so that the main ASIC/RTL path does not become fragme
 - [ ] Physical checks (such as DRC/LVS where applicable) are explicitly reported.
 - [ ] Claims are limited to the evidence produced; generated GDS alone is not signoff.
 
+## Current Specification-Driven Practice
+
+The [50 RTL Design Challenges project index](https://github.com/CodeWithOmsai77/50-RTL-Design-Challenges) lists Projects 01–11. The latest uploaded project is a structurally instantiated 4-bit ripple-carry adder with a user-reported exhaustive 512-vector passing result. The linked repository's [progress notes](https://github.com/CodeWithOmsai77/50-RTL-Design-Challenges/blob/main/docs/PROGRESS.md) distinguish implementation, testing and final review. Treat this as ongoing practice alongside the larger Verilator/SystemVerilog learning plan.
+
 ## 🔗 Evidence Repositories
 
 - [Verilog-Fundamentals](https://github.com/CodeWithOmsai77/Verilog-Fundamentals)
