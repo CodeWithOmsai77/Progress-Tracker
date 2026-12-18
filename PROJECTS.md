@@ -24,7 +24,7 @@ Repository: [CodeWithOmsai77/Verilog-Fundamentals](https://github.com/CodeWithOm
 
 ### 3. Introductory RTL-to-GDSII Flow
 
-Project: [6-to-64 Decoder](https://github.com/CodeWithOmsai77/RTL-to-GDSII-Projects/tree/main/01_Decoder_6to64)
+Project: [6-to-64 Decoder](https://github.com/CodeWithOmsai77/RTL-to-GDSII-Projects/tree/main/Workflow/01_Decoder_6to64)
 
 The repository contains SystemVerilog RTL and testbench, a layout preview, and generated GDS, ODB and DEF artifacts from a run using OpenROAD Flow Scripts with the Nangate45 platform.
 
@@ -65,6 +65,10 @@ Half adder, full adder and ripple-carry adder exercises are already documented i
 For each project, keep design RTL, testbench, simulation instructions, waveforms/reports where useful, and a short README. Use a project status only after the files and test evidence match it.
 
 ---
+
+## 50 RTL Design Challenges — Current Practice
+
+The dedicated [50-RTL-Design-Challenges repository](https://github.com/CodeWithOmsai77/50-RTL-Design-Challenges) now contains Projects 01–11. Project 11 uses four cascaded full-adder instances and has a user-reported exhaustive 512-input simulation pass (no failures). Per-project completion/review status is maintained in [docs/PROGRESS.md](https://github.com/CodeWithOmsai77/50-RTL-Design-Challenges/blob/main/docs/PROGRESS.md), not duplicated here.
 
 ## 🔗 Repositories
 
