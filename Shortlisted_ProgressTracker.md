@@ -11,10 +11,10 @@
 | Digital logic and combinational RTL | ✅ **Completed foundation** | Logic gates, MUX/DEMUX, encoders/decoders and hierarchical implementations are represented in the Verilog-Fundamentals repository. |
 | Basic sequential RTL | ✅ **Foundation completed** | Basic D flip-flop and resettable D flip-flop examples and testbenches are present in the repository. |
 | Verilator command workflow | 🔄 **In Progress** | Primary simulator/linter for this learning track; improve command fluency, warning diagnosis, builds and waveform traces. |
-| SystemVerilog and sequential RTL | 🔄 **In Progress** | Start with a JK flip-flop and learn SystemVerilog syntax/semantics deliberately. The JK project is not marked complete until its source, testbench and run evidence are committed. |
+| Sequential RTL and SystemVerilog | 🔄 **In Progress** | Projects 01–17 are committed in the 50-challenge repository. Finish 18–20, then study sequential timing and SystemVerilog in depth before 21. Project-level verification remains separately tracked. |
 | 6-to-64 decoder RTL-to-GDSII | 🧪 **Introductory flow executed** | Public project contains the design, testbench, layout image and GDS/ODB/DEF artifacts. This is not proof of timing closure, DRC/LVS cleanliness or signoff. |
 | Python for verification | ➡️ **Next** | Learn the Python features needed to write clean test automation. |
-| cocotb / reusable verification | ➡️ **Next, after Python basics** | Introduce only after the simulator workflow and required Python fundamentals are comfortable. |
+| cocotb / reusable verification | 🔄 **Used; deepen later** | Existing RTL-to-GDSII examples use cocotb; after Project 20, develop independent reference models and repeatable Python regressions. |
 | Standalone Yosys / OpenSTA workflows | ➡️ **Next, after RTL foundations** | Yosys was exercised as part of ORFS flow; learn its independent command flow and reports. Timing analysis needs explicit constraints and report interpretation. |
 
 ---
@@ -71,17 +71,15 @@ Goal: use Verilator deliberately instead of memorising commands blindly.
 - [ ] Run the same project through a small, readable Makefile with clear targets.
 - [ ] Record common errors, their causes and the fix in the project documentation.
 
-### Priority B — SystemVerilog + Sequential RTL
+### Priority B — Finish Beginner Projects 18–20
 
-Active exercise: **JK flip-flop**. Treat it as a learning target until its implementation is pushed and verified.
+The [50 RTL challenge repository](https://github.com/CodeWithOmsai77/50-RTL-Design-Challenges) now contains Projects 01–17. Current work: complete the beginner sequence without skipping timing and verification reasoning.
 
-- [ ] Derive the JK truth table and next-state behaviour before writing RTL.
-- [ ] Learn the SystemVerilog constructs needed for the module and testbench.
-- [ ] Keep synthesizable design RTL separate from the testbench.
-- [ ] Build a self-checking testbench covering hold, set, reset and toggle behaviour as required by the specification.
-- [ ] Run Verilator lint, simulation and a waveform inspection.
-- [ ] Review the design/testbench against the expected behaviour and document fixes.
-- [ ] Commit source, testbench, simulation/build files and a short README.
+- [ ] **P18:** 4-bit universal shift register — hold, shift left/right, parallel load, serial I/O where specified.
+- [ ] **P19:** 4-bit up counter — enable, synchronous clear, wraparound and timing.
+- [ ] **P20:** modulo-10 counter debugging — inject a fault, detect the mismatch and explain the cause.
+- [ ] For each, review RTL, self-checking testbench, waveform, and simulation evidence.
+- [ ] After P20, pause for deeper digital-electronics and sequential timing study before P21.
 
 Concept sequence to learn in context:
 
@@ -96,7 +94,7 @@ Concept sequence to learn in context:
 
 ## ➡️ Next — Follow This Order
 
-### 1. SystemVerilog Fundamentals
+### 1. SystemVerilog Fundamentals (after Project 20)
 
 - [ ] Explain key Verilog/SystemVerilog differences rather than translating syntax mechanically.
 - [ ] Practice combinational and sequential examples with lint, simulation and expected-result checks.
@@ -186,7 +184,7 @@ Keep these tracks optional so that the main ASIC/RTL path does not become fragme
 
 ## Current Specification-Driven Practice
 
-The [50 RTL Design Challenges project index](https://github.com/CodeWithOmsai77/50-RTL-Design-Challenges) lists Projects 01–11. The latest uploaded project is a structurally instantiated 4-bit ripple-carry adder with a user-reported exhaustive 512-vector passing result. The linked repository's [progress notes](https://github.com/CodeWithOmsai77/50-RTL-Design-Challenges/blob/main/docs/PROGRESS.md) distinguish implementation, testing and final review. Treat this as ongoing practice alongside the larger Verilator/SystemVerilog learning plan.
+The [50 RTL Design Challenges project index](https://github.com/CodeWithOmsai77/50-RTL-Design-Challenges) lists Projects 01–17 as committed. Project 17 compares synchronous and asynchronous reset; its current RTL is 1-bit and differs from the workbook's specified 4-bit, three-module architecture. The linked repository's [progress notes](https://github.com/CodeWithOmsai77/50-RTL-Design-Challenges/blob/main/docs/PROGRESS.md) distinguish implementation, testing, specification gaps and final review. Projects 18–20 precede a dedicated SystemVerilog/digital-timing learning phase.
 
 ## 🔗 Evidence Repositories
 
