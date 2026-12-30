@@ -10,10 +10,10 @@
 | Bash / core Linux utilities | **In use** | Navigate the workspace, inspect files, run builds and diagnose tool output. |
 | Git + GitHub | **In use** | Version control, project history, repository and README maintenance. |
 | Make / Makefile | **In use** | Repeatable project commands; the Verilog-Fundamentals repo has Makefile automation. |
-| Verilator | **Primary simulator/linter** | Current learning focus: lint warnings, top-module selection, binary builds, timing support and waveform tracing. Check the local version with `verilator --version`. |
+| Verilator | **In use — lint / simulation** | Used for strict RTL diagnostics, top-module selection, `--binary --timing` and waveform traces. Check locally with `verilator --version`. |
 | GTKWave | **Available / used** | Waveform inspection for simulation debugging where a compatible trace is generated. |
-| Icarus Verilog | **Available / used in earlier exercises** | Retained as a secondary/historical simulator; Verilator is the primary simulator for the current project track. |
-| Python 3 | **Available / learning for verification** | Strengthen Python fundamentals before adopting cocotb for test automation. |
+| Icarus Verilog / VVP | **In use — 50 RTL challenges** | Compiles and runs the challenge testbenches, including recent sequential reset comparisons. |
+| Python 3 | **Available / learning for verification** | Used with cocotb in existing sequential examples; deepen Python fundamentals and independent reference models. |
 | Docker | **In use** | Runs the OpenROAD Flow Scripts environment without installing the entire flow natively. |
 | C/C++ build toolchain | **Available** | g++ and build tooling used by compiled simulation/build workflows. |
 
@@ -27,7 +27,7 @@
 | Nangate45 | Platform/standard-cell library selected for the introductory flow. It is a learning platform, not a claim about a production process node. |
 | OpenSTA / timing stage | Timing checks appeared in the flow output, including a warning that clock `*` was not found. Learn proper SDC constraints and standalone timing reports before making timing-closure claims. |
 
-Flow evidence: [RTL-to-GDSII Decoder project](https://github.com/CodeWithOmsai77/RTL-to-GDSII-Projects/tree/main/01_Decoder_6to64).
+Flow evidence: [RTL-to-GDSII Decoder project](https://github.com/CodeWithOmsai77/RTL-to-GDSII-Projects/tree/main/Workflow/01_Decoder_6to64).
 
 **Important:** generated GDS/ODB/DEF files demonstrate a flow run; they do not alone prove DRC/LVS cleanliness, valid timing constraints, timing closure or fabrication signoff.
 
@@ -35,18 +35,17 @@ Flow evidence: [RTL-to-GDSII Decoder project](https://github.com/CodeWithOmsai77
 
 ## 🔄 Current Tool-Learning Priority
 
-1. **Verilator CLI and workflow:** version, top module, `--lint-only -Wall`, `--binary --timing`, build output, executable launch, trace options and useful error diagnosis.
-2. **SystemVerilog:** learn syntax and semantics with small RTL projects and self-checking testbenches.
-3. **Python for verification:** functions, collections, exceptions, modules, file handling and virtual environments.
-4. **cocotb:** Python-based simulation tests, clocking, assertions, logs and reproducible regression.
-5. **Standalone Yosys:** script a small design, synthesize it, read statistics and inspect the mapped/generic netlist.
-6. **OpenSTA and OpenROAD deeper use:** SDC constraints, timing reports, critical paths, flow logs and physical-check reports.
+1. **Finish RTL Projects 18–20** using Icarus/VVP, Verilator lint, self-checking testbenches and GTKWave.
+2. **Study SystemVerilog and sequential timing** in depth before starting Project 21.
+3. **Strengthen Python and cocotb** with reusable verification models and repeatable regressions.
+4. **Standalone Yosys:** script synthesis, analyze statistics and inspect the netlist.
+5. **OpenSTA and OpenROAD:** SDC constraints, setup/hold reports, critical paths and physical checks.
 
 ## ➡️ Next / Not Yet Confirmed as In Use
 
 | Tool | Planned purpose | Status |
 |---|---|---|
-| cocotb | Python-driven RTL testbenches and regression | **Next**, after Python fundamentals and simulator workflow. |
+| cocotb | Python-driven RTL testbenches and regression | **Used in RTL-to-GDSII examples**; deeper reusable regressions planned after Project 20. |
 | Verible | SystemVerilog lint/format workflow | **Later**; installation and current use have not been confirmed. |
 | SymbiYosys | Formal verification experiments | **Later**, after RTL and assertion fundamentals. |
 | OpenLane / SKY130 | Alternative educational RTL-to-GDSII platform/PDK | **Later**; not the current active flow. |
