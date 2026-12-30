@@ -13,8 +13,8 @@ Use this page as the dashboard. The detailed checklist lives in [Shortlisted_Pro
 |---|---|---|
 | Combinational RTL foundations | ✅ **Completed foundation** | Gates, MUX/DEMUX, encoder/decoder designs, including hierarchical designs, are in [Verilog-Fundamentals](https://github.com/CodeWithOmsai77/Verilog-Fundamentals). |
 | Basic sequential RTL | ✅ **Foundation completed** | D flip-flop and resettable D flip-flop examples are present in the Verilog repository. Continue with additional sequential designs. |
-| Verilator workflow | 🔄 **In Progress** | Verilator is the primary simulator/linter for the current track. Focus on command options, lint diagnostics, builds, timing and trace workflows. |
-| 50 RTL Design Challenges | 🔄 **In Progress** | Projects 01–11 have been uploaded to the [challenge repository](https://github.com/CodeWithOmsai77/50-RTL-Design-Challenges). Project 11 is a four-stage ripple-carry adder with a user-reported 512/512 binary-vector pass result. The [project tracker](https://github.com/CodeWithOmsai77/50-RTL-Design-Challenges/blob/main/docs/PROGRESS.md) distinguishes verified projects from those still in review. |
+| Verilator workflow | 🔄 **In Progress** | Icarus Verilog/VVP runs challenge testbenches, while Verilator provides strict lint and an additional simulation path. Focus on diagnostics, build options, and trace workflows. |
+| 50 RTL Design Challenges | 🔄 **In Progress** | Projects 01–17 have been committed to the [challenge repository](https://github.com/CodeWithOmsai77/50-RTL-Design-Challenges). Projects 18–20 remain in the beginner roadmap. The count reflects implemented folders, not 17 fully verified designs. The [project tracker](https://github.com/CodeWithOmsai77/50-RTL-Design-Challenges/blob/main/docs/PROGRESS.md) distinguishes verified projects from those still in review. |
 | RTL-to-GDSII flow | 🧪 **Introductory flow run** | A 6-to-64 decoder flow produced GDS, ODB, DEF and a layout image using OpenROAD Flow Scripts and the Nangate45 platform. Timing closure/signoff has **not** been established. |
 | Python verification / cocotb | 🔄 **Continue progressively** | Cocotb tests have already been used for sequential examples. Strengthen Python and build reusable, self-checking verification after the core RTL challenge work. |
 | Standalone synthesis and timing analysis | ➡️ **Next, after RTL foundations** | Yosys was exercised as part of the ORFS flow; learn its independent command flow and reports. Timing analysis needs explicit constraints and report interpretation. |
@@ -23,13 +23,13 @@ Use this page as the dashboard. The detailed checklist lives in [Shortlisted_Pro
 
 ## 🎯 Recommended Learning Order
 
-1. **Finish the core Verilator workflow:** lint, compile/build, execute, diagnose warnings/errors, use Make targets and inspect traces.
-2. **Learn SystemVerilog carefully:** syntax and semantics compared with Verilog; apply each concept in a small sequential RTL example.
-3. **Learn the Python required for verification:** functions, data structures, modules, exceptions and environment/package basics.
-4. **Start cocotb:** drive inputs, observe outputs, write self-checking checks and run repeatable tests.
-5. **Deepen the ASIC flow:** standalone Yosys synthesis and reports, then OpenSTA timing constraints/reports and OpenROAD physical-design checks.
+1. **Finish RTL challenge Projects 18–20:** shift register, counter and modulo-10 counter debugging; verify reset behavior, clock edges, and corner cases.
+2. **Pause before Project 21:** deeply review sequential digital electronics, propagation/setup/hold timing, reset and waveform interpretation.
+3. **Study SystemVerilog RTL and verification:** `logic`, `always_ff`, `always_comb`, arrays, enumerations, interfaces, assertions and reusable testbench patterns.
+4. **Strengthen Python and cocotb:** write independent reference models, deterministic regressions and useful failure reports.
+5. **Resume Projects 21–50**, then deepen standalone Yosys, OpenSTA constraints/reports and OpenROAD physical-design checks.
 
-Keep the order deliberate. Do not add a tool to the “in use” list just because it is planned or appears indirectly in a flow.
+Keep the order deliberate. Tool availability, demonstrated use and proficiency are different. The [challenge progress table](https://github.com/CodeWithOmsai77/50-RTL-Design-Challenges/blob/main/docs/PROGRESS.md) remains the verification-status source of truth.
 
 ---
 
