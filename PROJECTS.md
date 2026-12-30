@@ -34,20 +34,16 @@ The repository contains SystemVerilog RTL and testbench, a layout preview, and g
 
 ## 🔄 In Progress
 
-### 4. JK Flip-Flop — SystemVerilog / Verilator
+### 4. 50 RTL Challenges — Projects 18–20
 
-**Purpose:** use one manageable sequential design to practise the Verilator workflow and SystemVerilog syntax.
+**Current focus:** complete the beginner RTL challenge set before moving to more advanced SystemVerilog verification.
 
-Expected deliverables:
+- [ ] **P18 — 4-bit universal shift register:** all modes, bit ordering, serial/parallel inputs and edge timing.
+- [ ] **P19 — 4-bit up counter:** enable, synchronous clear, terminal count and wraparound.
+- [ ] **P20 — Modulo-10 counter fault analysis:** create and debug controlled design faults.
+- [ ] Independently derive expected results, run tests, inspect GTKWave and record limitations.
 
-- [ ] Define the JK truth table and next-state behaviour.
-- [ ] Synthesizable JK flip-flop RTL.
-- [ ] Self-checking SystemVerilog testbench with hold, set, reset and toggle cases.
-- [ ] Verilator lint and simulation run with test results recorded.
-- [ ] Waveform trace review and short debugging notes.
-- [ ] Clear README and reproducible build/run instructions.
-
-**Status note:** this is the active learning target; it is not listed as a completed public project yet.
+**After P20:** pause to study SystemVerilog thoroughly and review digital logic, reset, setup/hold and timing behavior before P21.
 
 ---
 
@@ -68,7 +64,7 @@ For each project, keep design RTL, testbench, simulation instructions, waveforms
 
 ## 50 RTL Design Challenges — Current Practice
 
-The dedicated [50-RTL-Design-Challenges repository](https://github.com/CodeWithOmsai77/50-RTL-Design-Challenges) now contains Projects 01–11. Project 11 uses four cascaded full-adder instances and has a user-reported exhaustive 512-input simulation pass (no failures). Per-project completion/review status is maintained in [docs/PROGRESS.md](https://github.com/CodeWithOmsai77/50-RTL-Design-Challenges/blob/main/docs/PROGRESS.md), not duplicated here.
+The dedicated [50-RTL-Design-Challenges repository](https://github.com/CodeWithOmsai77/50-RTL-Design-Challenges) contains Projects 01–17. The most recent project compares synchronous and asynchronous reset; its committed implementation uses 1-bit registers and the workbook requires a 4-bit modular version. This is an **implementation count, not a verified-design count**. Per-project completion, remaining spec gaps and review status are maintained in [docs/PROGRESS.md](https://github.com/CodeWithOmsai77/50-RTL-Design-Challenges/blob/main/docs/PROGRESS.md).
 
 ## 🔗 Repositories
 
